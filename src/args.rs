@@ -41,7 +41,7 @@ pub enum Subcommand {
         /// `--base-dir` allows you to specify the parent directory under which those files should
         /// live inside the host/trait directory.
         #[clap(short, long)]
-        base_dir: Option<String>,
+        base_dir: Option<PathBuf>,
 
         /// The trait to which the files should be added to.
         #[clap(short, long)]

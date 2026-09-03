@@ -3,6 +3,7 @@ use log::debug;
 
 use crate::{CONFIG, args::Subcommand, config::bois::RawConfiguration};
 
+mod adopt;
 mod deploy;
 mod diff;
 mod init;
@@ -26,7 +27,11 @@ pub fn run_subcommand(raw_config: RawConfiguration, subcommand: &Subcommand) -> 
     match subcommand {
         Subcommand::Plan => deploy::run_deploy(config, true),
         Subcommand::Deploy => deploy::run_deploy(config, false),
-        Subcommand::Adopt => todo!(),
+        Subcommand::Adopt {
+            paths,
+            base_dir,
+            r#trait,
+        } => adopt::adopt(&config, paths, base_dir.as_ref(), r#trait.as_ref()),
         Subcommand::Diff => diff::diff(config),
         Subcommand::Init { .. } => unreachable!("handled above"),
     }
