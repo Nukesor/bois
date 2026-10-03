@@ -6,10 +6,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Downloads](https://img.shields.io/github/downloads/nukesor/bois/total.svg)](https://github.com/nukesor/bois/releases)
 
-**DON'T USE THIS YET.**
-The project is highly experimental and very much work in progress. \
-It's only public so I don't have to hassle around with deployment keys and such.
-
 ## What does it do?
 
 Bois is an opinionated dotfile or system provisioning tool for your :sparkles:personal:sparkles: computers (hosts).
@@ -28,6 +24,11 @@ You could say that it aims to strike a balance between Chezmoi and Ansible/Salts
 - [Design Goals](https://github.com/Nukesor/bois#design-goals)
 - [Similar Projects](https://github.com/Nukesor/bois#similar-projects)
 - [Contributing](https://github.com/Nukesor/bois#contributing)
+
+## State of the project
+
+The project is already in use by myself and is fairly stable.
+There'll definitly be room for improvement and there're still features that're missing, but it works.
 
 ## Features
 
